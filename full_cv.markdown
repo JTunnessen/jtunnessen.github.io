@@ -5,7 +5,6 @@ permalink: /cv/
 ---
 
 <div class="no-print cv-download-bar">
-  <a href="{{ '/assets/Tunnessen-CV.pdf' | relative_url }}" class="cv-download-btn">&#11123; Download PDF</a>
   <a href="#" onclick="window.print(); return false;" class="cv-download-btn">&#128424; Print</a>
 </div>
 
