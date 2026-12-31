@@ -19,9 +19,9 @@
 # in the templates via {{ site.myvariable }}.
 
 title: James E. Tunnessen Jr.
-email: info@gradientdescent.biz
+email: info@governbox.ai
 author: James E. Tunnessen Jr.
-description: "James E. Tunnessen Jr. — AI governance executive and D.Eng. candidate (AI/ML) at George Washington University; founder of Gradient Descent LLC (think tank, labs & advisory) and GOVERNBOX.ai; former federal CIO/CAIO at NEA, VOA, USDA, and DHS."
+description: "James E. Tunnessen Jr. — AI governance executive and D.Eng. candidate (AI/ML) at George Washington University; Founder & CEO of GOVERNBOX.ai; former federal CIO/CAIO at NEA, VOA, USDA, and DHS."
 baseurl: ""
 url: "https://jtunnessen.github.io"
 github_username: "JTunnessen"
