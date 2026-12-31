@@ -24,6 +24,7 @@ Some recent events:<br>
 **11/16/2026** Published **[Why Your AI Tooling Isn't AI Governance](https://www.forbes.com/councils/forbestechcouncil/2026/11/16/why-your-ai-tooling-isnt-ai-governance/)** on Forbes.com<br>
 **11/4–11/6/2026** Exhibited GOVERNBOX.ai at the **Privacy + Security Forum** in Washington, DC<br>
 **11/5/2026** Published **[Your Nonprofit Is Accountable for AI It Didn't Build](https://www.nonprofitpro.com/post/your-nonprofit-is-accountable-for-ai-it-didnt-build/)** on NonProfit PRO<br>
+**October 2026** VIP Guest at the **Gartner IT Symposium/Xpo 2026** in Orlando<br>
 **10/12/2026** Published **[What Is AI Governance?](https://www.notes.governbox.ai/p/what-is-ai-governance)** on Lab Notes (Substack)<br>
 **10/6–10/9/2026** Exhibited GOVERNBOX.ai (Booth 426) at **IAPP Privacy. Security. Risk. + AI Governance Global 2026** in Seattle<br>
 **6/12/2026** Lightning Talk on <em>AI-Driven DevSecOps in Practice</em> at the Federal Tech Leaders Conference by GovCIO Media & Research<br>
