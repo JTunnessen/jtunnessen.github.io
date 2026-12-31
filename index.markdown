@@ -14,6 +14,7 @@ ___
 
 Upcoming:<br>
 
+**3/23–3/24/2027** **IAPP Global Summit 2027**: Privacy, AI governance and cybersecurity law, in Washington, DC<br>
 **2/16–2/23/2027** Attending **AAAI-27**, the 41st AAAI Conference on Artificial Intelligence, in Montréal<br>
 **2/3–2/4/2027** Exhibiting GOVERNBOX.ai at **Digital Transformation Expo Global**, Olympia London, UK<br>
 **1/24–1/26/2027** Attending the **Privacy Law Salon: Miami Roundtable 2027** (Privacy + Security Academy)<br>
